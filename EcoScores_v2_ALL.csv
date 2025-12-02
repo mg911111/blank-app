@@ -1,0 +1,16 @@
+Material,Variant,Category,Eco_Score_1best_10worst,Certifications,Notes,Source_URL
+Cotton,Conventional (global avg),Natural plant fiber,6,,High agrochemical & water inputs,https://textileexchange.org/
+Cotton,Organic (global avg),Natural plant fiber,4,GOTS,Reduced synthetic chemistry,https://soilassociation.org/
+Cotton,Organic (rain-fed),Natural plant fiber,3,GOTS,Low irrigation; strong sustainability,https://textileexchange.org/
+Cotton,Recycled,Natural plant fiber (recycled),2,RCS,Avoids farming; fiber shortening,https://textileexchange.org/
+Linen (Flax),EU flax,Natural plant fiber,2,European Flax,Low input, rain-fed crop,https://europeanflax.com/
+Hemp,Conventional,Natural plant fiber,2,,Low pesticide/water; durable,https://www.eco-stylist.com/
+Wool,Conventional (sheep),Animal fiber,6,,Methane & land use impacts,https://mistrafuturefashion.com/
+Wool,Recycled,Animal fiber (recycled),3,GRS,Avoids farming impacts,https://textileexchange.org/
+Silk,Conventional,Animal-based fiber,7,,Resource & ethical concerns,https://goodonyou.eco/
+Viscose,Conventional,Man-made cellulosic,6,,Deforestation & chemistry risk,https://canopyplanet.org/
+Lyocell (TENCEL™),Closed-loop,Man-made cellulosic,3,FSC,Low impact MMCF,https://lenzing.com/
+Polyester (PET),Virgin,Synthetic (petro-based),9,,High energy & microplastics,https://quantis.com/
+Polyester (rPET),Recycled bottle,Synthetic (recycled),5,GRS,Lower energy vs virgin,https://sustainyourstyle.org/
+Nylon (PA6),Virgin,Synthetic (petro-based),9,,High energy; N₂O from adipic acid,https://quantis.com/
+Nylon (recycled),From nets,Synthetic (recycled),6,GRS,Reduces waste; microplastics persist,https://aquafil.com/
